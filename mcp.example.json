@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pictogrammers": {
+      "command": "node",
+      "args": ["F:/_projects/dru/pictogrammers-mcp/dist/index.js"],
+      "env": {
+        "PICTOGRAMMERS_PROJECT_DIR": "${workspaceFolder}"
+      }
+    }
+  }
+}
